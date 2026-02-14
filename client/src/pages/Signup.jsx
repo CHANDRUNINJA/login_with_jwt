@@ -19,7 +19,7 @@ const Signup = () => {
   };
 
   return (
-    <div className="relative flex items-center justify-center min-h-screen overflow-hidden text-white">
+    <div className="relative flex items-center justify-center min-h-screen overflow-hidden text-white" style={{ backgroundColor: "#000000" }}>
       <ParticleBackground />
 
       <form

@@ -6,7 +6,7 @@ const Dashboard = () => {
   const { logout } = useContext(AuthContext);
 
   return (
-    <div className="relative min-h-screen overflow-hidden text-white">
+    <div className="relative min-h-screen overflow-hidden text-white" style={{ backgroundColor: "#000000" }}>
       <ParticleBackground />
 
       <nav className="relative z-10 flex justify-between items-center px-8 py-6 bg-white/5 backdrop-blur-md border-b border-white/10">

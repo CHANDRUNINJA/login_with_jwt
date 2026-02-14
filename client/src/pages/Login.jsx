@@ -22,7 +22,7 @@ const Login = () => {
   };
 
   return (
-    <div className="relative flex items-center justify-center min-h-screen overflow-hidden text-white" style={{ backgroundColor: "#0f172a" }}>
+    <div className="relative flex items-center justify-center min-h-screen overflow-hidden text-white" style={{ backgroundColor: "#000000" }}>
       <ParticleBackground />
 
       <form
